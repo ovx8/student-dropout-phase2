@@ -1,0 +1,103 @@
+feature,coefficient
+tuition_up_to_date,-1.7346
+sem2_approved,-1.5107
+mother_occupation_Student,0.975
+application_mode_International student (bachelor),-0.8802
+course_Basic Education,0.8225
+course_Equinculture,0.7051
+sem1_approved,-0.6747
+sem2_enrolled,0.6489
+mother_occupation_Skilled agriculture,-0.6388
+father_occupation_Other situation,0.6199
+mother_qualification_Incomplete secondary,0.6073
+course_Animation and Multimedia Design,-0.6012
+father_qualification_Unknown,0.5546
+application_mode_infrequent_sklearn,-0.5518
+course_Social Service,-0.5468
+marital_status_Divorced,-0.5395
+course_Veterinary Nursing,-0.5091
+mother_occupation_Other situation,0.4873
+no_academic_record,-0.4623
+course_Agronomy,-0.458
+debtor,0.456
+sem2_grade,-0.4241
+father_occupation_Skilled agriculture,-0.4224
+international,-0.4209
+marital_status_Married,0.409
+application_mode_Change of institution/course,0.4064
+mother_qualification_Higher education,-0.3816
+mother_occupation_infrequent_sklearn,0.3694
+course_Management (evening),0.3623
+previous_qualification_Higher education,0.3603
+father_qualification_infrequent_sklearn,-0.3571
+course_Social Service (evening),-0.3523
+application_mode_Over 23 years old,0.3245
+application_mode_Transfer,0.3234
+previous_qualification_Incomplete secondary,-0.3186
+application_mode_2nd phase - general contingent,0.2905
+application_mode_Holders of other higher courses,0.2766
+mother_qualification_Unknown,0.276
+mother_occupation_Technicians,-0.2741
+father_occupation_Unskilled workers,0.2711
+sem1_enrolled,0.268
+mother_occupation_Unskilled workers,-0.2637
+course_Management,-0.2597
+sem2_credited,0.2567
+mother_qualification_Secondary,-0.2459
+father_occupation_infrequent_sklearn,-0.2314
+unemployment_rate,0.2272
+gender_male,0.2271
+sem1_credited,0.2166
+application_mode_3rd phase - general contingent,0.2109
+course_Oral Hygiene,0.2108
+course_Advertising and Marketing Management,0.2105
+application_mode_Technological specialization diploma holders,-0.2103
+mother_occupation_Services and sales,-0.2079
+previous_qualification_Basic or less,0.1987
+special_needs,-0.1872
+mother_occupation_Administrative staff,-0.1771
+marital_status_Single,0.1638
+scholarship_holder,-0.1626
+mother_qualification_Basic or less,-0.1583
+application_mode_Change of course,-0.1382
+course_Journalism and Communication,0.1347
+course_infrequent_sklearn,0.1315
+father_occupation_Administrative staff,0.1288
+father_occupation_Student,-0.1206
+father_occupation_Services and sales,-0.1205
+displaced,0.1161
+father_qualification_Higher education,0.1159
+mother_occupation_Managers and executives,-0.1125
+course_Tourism,0.1093
+father_qualification_Secondary,-0.1015
+father_qualification_Basic or less,-0.1009
+previous_qualification_Secondary,-0.0996
+course_Informatics Engineering,0.0986
+father_occupation_Managers and executives,0.0944
+mother_occupation_Skilled industry and crafts,-0.0911
+application_order,0.0871
+daytime_attendance,0.0837
+course_Nursing,0.0764
+admission_grade,-0.0626
+marital_status_infrequent_sklearn,0.0604
+age_at_enrollment,0.0589
+father_occupation_Professionals,-0.0581
+sem2_without_evaluations,-0.0579
+sem1_grade,0.0533
+inflation_rate,-0.0532
+previous_qualification_Post-secondary / technical,-0.047
+father_occupation_Armed forces,-0.046
+course_Communication Design,-0.0409
+mother_occupation_Professionals,0.0275
+sem1_evaluations,-0.0245
+application_mode_1st phase - general contingent,0.0235
+application_mode_1st phase - special contingent (Madeira),0.0184
+father_qualification_Incomplete secondary,-0.0173
+sem2_evaluations,0.0163
+previous_qualification_grade,0.0112
+sem1_without_evaluations,-0.0112
+father_occupation_Skilled industry and crafts,-0.0082
+father_occupation_Technicians,-0.007
+father_occupation_Machine operators,-0.0062
+mother_qualification_infrequent_sklearn,-0.0037
+gdp,0.0029

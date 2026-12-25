@@ -1,0 +1,19 @@
+{
+  "rows_raw": 4424,
+  "explicit_missing": 0,
+  "duplicate_rows": 0,
+  "hidden_missing_mother_qualification": 130,
+  "hidden_missing_father_qualification": 112,
+  "hidden_missing_mother_occupation": 17,
+  "hidden_missing_father_occupation": 19,
+  "rows_with_hidden_missing": 148,
+  "no_academic_record": 180,
+  "no_academic_record_by_course": {
+    "Animation and Multimedia Design": 180
+  },
+  "approved_gt_enrolled": 0,
+  "grade_zero_but_approved": 0,
+  "international_vs_nationality_mismatch": 0,
+  "rows_clean": 4424,
+  "columns_clean": 39
+}
